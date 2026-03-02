@@ -46,6 +46,11 @@ From the Azure Portal home screen:
 -   Search for **Storage account**
 -   Select **Storage account (Microsoft)**
 -   Click **Create**
+![VM1](https://github.com/user-attachments/assets/9890aabf-edef-41de-bb38-0182084a562f)
+![VM2](https://github.com/user-attachments/assets/c044b81f-1148-485d-90b2-f99a249234df)
+![VM3](https://github.com/user-attachments/assets/25273c4d-6916-471f-a701-1af537bbc09c)
+![VM4](https://github.com/user-attachments/assets/fdaf8e71-40ec-42ea-8ea9-8f55ff58a78e)
+
 
 ### Why This Matters
 
@@ -71,6 +76,15 @@ Everything from backups to web apps relies on storage.
 -   Region: East US
 -   Performance: Standard
 -   Redundancy: **Geo-redundant storage (GRS)**
+
+
+![VM5](https://github.com/user-attachments/assets/58e75c99-4cba-488f-8498-8a7120a711ce)
+![V6](https://github.com/user-attachments/assets/385d260e-a636-4c9f-b350-06604c3592cc)
+![VM7](https://github.com/user-attachments/assets/257aa3a2-9969-4ec7-959e-5a94b2b4a9ae)
+![VM8](https://github.com/user-attachments/assets/b143fd07-e189-4562-9d91-881faa6776bc)
+
+
+
 
 ### 🌎 Why I Selected GRS
 
@@ -98,6 +112,11 @@ This simulates production-level availability design.
 -   Selected Virtual Network: `vNet-Prod`\
 -   Microsoft network routing
 
+![VM9](https://github.com/user-attachments/assets/165653a6-c32e-4d42-9621-3b2374de0c71)
+![VM10](https://github.com/user-attachments/assets/7a11ae1f-d2fe-485e-b9c7-03df06df23e9)
+![VM11](https://github.com/user-attachments/assets/e8ddc967-d394-44bb-8e48-6b7065e765a3)
+
+
 ### 🔐 Why This Is Important
 
 Instead of allowing open internet access, I restricted storage access
@@ -118,6 +137,8 @@ architecture.
 -   Soft delete for blobs (7 days)
 -   Soft delete for containers (7 days)
 -   Blob versioning
+
+![VM12](https://github.com/user-attachments/assets/e4981c09-7404-4f6f-9782-976aed7e4ede)
 
 ### 🛡️ Why This Matters
 
@@ -149,6 +170,9 @@ Azure already encrypts data at rest. Infrastructure encryption adds:
 
 Often required for compliance-focused environments.
 
+![VM13](https://github.com/user-attachments/assets/01a1da83-9fea-4747-a42f-5cc1ec419ae2)
+
+
 ------------------------------------------------------------------------
 
 ## Step 6: Review + Create
@@ -157,6 +181,10 @@ Often required for compliance-focused environments.
 -   Deployed storage account
 -   Verified successful deployment
 -   Reviewed networking, encryption, and data protection settings
+
+![VM14](https://github.com/user-attachments/assets/aa1c872c-815c-446b-9878-4afaf35e587b)
+![VM15](https://github.com/user-attachments/assets/7e479f2b-48a8-4125-b123-47b8c9da58af)
+
 
 ------------------------------------------------------------------------
 
@@ -180,21 +208,3 @@ Often required for compliance-focused environments.
 -   Encryption implementation
 -   Security-first cloud design
 
-------------------------------------------------------------------------
-
-# 📌 Resume Bullet
-
-Configured a secure Azure Storage Account with geo-redundant storage
-(GRS), virtual network access controls, blob versioning, soft delete,
-and infrastructure encryption to simulate enterprise-level data
-protection and availability architecture.
-
-------------------------------------------------------------------------
-
-# 📷 Screenshots
-
-(Add your screenshots below each section)
-
-Example:
-
-![Create Storage Account](images/create-storage.png)
